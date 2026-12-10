@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.snapshift.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HeldItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
